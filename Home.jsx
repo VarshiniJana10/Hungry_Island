@@ -14,6 +14,28 @@ import img3 from "./assets/dining2.jpg";
 import img4 from "./assets/floor-seating.jpg";
 import img5 from "./assets/lounge.jpg";
 
+import biryaniImg from "./assets/chickenbiriyani.jpg";
+import butterChickenImg from "./assets/butterchicken.jpg";
+import garlicnaanImg from "./assets/garlicnaan.jpg";
+
+const specials = [
+  {
+    name: "Biryani",
+    desc: "Delicious and authentic taste",
+    img: biryaniImg,
+  },
+  {
+    name: "Butter Chicken",
+    desc: "Delicious and authentic taste",
+    img: butterChickenImg,
+  },
+  {
+    name: "Butter Naan",
+    desc: "Delicious and authentic taste",
+    img: garlicnaanImg,
+  },
+];
+
 const slides = [
   {
     title: "Welcome to Hungry Island",
@@ -181,8 +203,41 @@ export default function App() {
         <h2 className="text-2xl md:text-3xl font-bold text-center mb-8 text-[#e6b84c]">
           Today's Specials
         </h2>
+        <div className="grid md:grid-cols-3 gap-6 mt-10">
+  {specials.map((item, i) => (
+    <div
+      key={i}
+      className="bg-[#121212] rounded-xl overflow-hidden shadow-lg"
+    >
+      {/* IMAGE */}
+      <img
+        src={item.img}
+        alt={item.name}
+        className="w-full h-48 object-cover"
+      />
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      {/* CONTENT */}
+      <div className="p-5">
+        <h3 className="text-[#d4af37] font-semibold text-lg">
+          {item.name}
+        </h3>
+
+        <p className="text-gray-400 text-sm mt-1">
+          {item.desc}
+        </p>
+
+        <button className="
+          mt-4 px-4 py-2 rounded-md
+          bg-[#d4af37] text-black font-medium
+          hover:scale-105 transition
+        ">
+          Order Now
+        </button>
+      </div>
+    </div>
+  ))}
+</div>
+        {/* <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
           {["Biryani", "Butter Chicken", "Tandoori"].map((item, i) => (
             <div
               key={i}
@@ -192,9 +247,9 @@ export default function App() {
                 src={img2}
                 alt={item}
                 className="w-full h-40 sm:h-48 object-cover"
-              />
+              /> */}
 
-              <div className="p-4">
+              {/* <div className="p-4">
                 <h3 className="text-lg font-bold text-[#e6b84c]">{item}</h3>
                 <p className="text-gray-400 text-sm">
                   Delicious and authentic taste
@@ -206,7 +261,7 @@ export default function App() {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
 
       {/* TESTIMONIAL */}
       <div className="bg-black text-white py-12 px-4 text-center">
@@ -225,6 +280,7 @@ export default function App() {
         <p>© 2026 Hungry Island Restaurant</p>
       </div>
 
+    </div>
     </div>
   );
 }

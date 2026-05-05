@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔥 Fix arrow position */
+.swiper-button-next,
+.swiper-button-prev {
+  color: white !important;
+  top: 50% !important;              /* center vertically */
+  transform: translateY(-50%);
+  width: 35px;
+  height: 35px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 50%;
+}
+
+/* smaller arrow icon */
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 10px !important;
+}
+
+/* spacing from edges */
+.swiper-button-prev {
+  left: 20px !important;
+}
+
+.swiper-button-next {
+  right: 20px !important;
+}
+

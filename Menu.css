@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  background: #f5efe6;
+  font-family: "Poppins", sans-serif;
+}
+
+.page {
+  padding: 30px 60px;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+}
+
+.header .mini {
+  letter-spacing: 4px;
+  color: #b08d57;
+  font-size: 12px;
+}
+
+.header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 46px;
+  margin: 10px 0;
+}
+
+.header span {
+  color: #b08d57;
+}
+
+.header .sub {
+  color: #777;
+  font-size: 13px;
+}
+
+/* TOP */
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+}
+
+.top input {
+  width: 280px;
+  padding: 12px 18px;
+  border-radius: 30px;
+  border: 1px solid #e2d3b5;
+  background: white;
+}
+
+/* FILTER */
+.filter button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+.filter .active {
+  background: #7b1e2b;
+  color: white;
+}
+
+/* CATEGORIES */
+.cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.cats button {
+  padding: 10px 16px;
+  border-radius: 30px;
+  border: 1px solid #e5d3b3;
+  background: white;
+  font-size: 13px;
+}
+
+.cats .active {
+  background: #c89b3c;
+  color: white;
+}
+
+/* SECTION */
+.section {
+  text-align: center;
+  letter-spacing: 4px;
+  color: #b08d57;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #eadcc6;
+  padding: 14px;
+  text-align: center;
+  position: relative;
+}
+
+.card img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  border: 4px solid #f5efe6;
+}
+
+.card h3 {
+  font-size: 13px;
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+.card p {
+  font-size: 11px;
+  color: #777;
+}
+
+.time {
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.price {
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.card button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 7px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(to right, #c89b3c, #b08d57);
+  color: white;
+  font-size: 12px;
+}
+
+/* HEART */
+.fav {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+/* FOOTER STRIP */
+.footer-strip {
+  margin-top: 40px;
+  padding: 15px;
+  border: 1px solid #eadcc6;
+  border-radius: 30px;
+  display: flex;
+  justify-content: space-around;
+  background: #f9f4ec;
+  font-size: 13px;
+}
